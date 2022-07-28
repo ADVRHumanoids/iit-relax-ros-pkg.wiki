@@ -4,7 +4,7 @@
 Official MIR documentation is [here](https://supportportal.mobile-industrial-robots.com/support-files/manuals/html/en/mir250_user_guide_1.4/content/_resources/pdf/mir250%20user%20guide%201.4_en.pdf).   
 In the official doc there are photos and better explanations, so please refer to it first. This wiki is just a recap for refresh quickly what you have learnt from the official doc.
 
-## Switch on the platform
+## Switch on the MIR platform
 Switch buttons for the platform are in the bottom left part.  
 1. To switch on, press the power button (the right one among the three)  
 
@@ -62,5 +62,14 @@ gui is at [http://192.168.12.20/dashboards/mirconst-guid-0000-0001-dashboards00]
 ## Connecting MIR to internet
 _todo_
 
+# Arm usage
+_todo probably a new wiki page is necessary to keep things more clean_
+
 # Troubleshoot
-_todo_
+- Platform does not switch on. Check *cold startup* section.
+- Platform is on but it does not move
+  1. Check battery status
+  2. Check if you have choose the right mode (manual - autonomous)
+  3. Check if some cables are hanging on the platform sides, making the sensors to detect them an not moving to avoid collision
+
+
