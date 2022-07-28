@@ -2,7 +2,7 @@
 *As now these are just notes, they have to be checked, including grammar issues*
 
 Official MIR documentation is [here](https://supportportal.mobile-industrial-robots.com/support-files/manuals/html/en/mir250_user_guide_1.4/content/_resources/pdf/mir250%20user%20guide%201.4_en.pdf).   
-In the official doc there are photos and better explanations, so please refer to it first. This wiki is just a recap for refresh quickly what you have learnt from the official doc.
+In the official doc there are photos and better explanations, so please refer to it first. This wiki is just a recap to help you refresh quickly what you have learnt from the official doc.
 
 ## Switch on the MIR platform
 Switch buttons for the platform are in the bottom left part.  
