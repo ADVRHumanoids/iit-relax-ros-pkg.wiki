@@ -36,6 +36,10 @@ To disconnect the battery:
 4. Pull up the lever to reconnect the battery
 5. Do not forget to lock the battery lock by rotating the gold pummel **counterclockwise**
 
+## Robot switch off
+1. Keep power button pressed for three seconds.
+2. It will start blinking red. Wait until all lights are off
+
 ## Recharge the battery
 When you finish your experiment, please check the battery status. If it is low, it is nice to connect it to the charger for next person that will use the robot.  
 1. As today, the power supply is in the not locked wardrobe at the end of the room. Be sure to take the MIR one (it has a handle on the top) and not the Centauro one (which has a label _centauro_ on it).
