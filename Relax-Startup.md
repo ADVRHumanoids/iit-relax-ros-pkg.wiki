@@ -64,7 +64,13 @@ _todo, like how to remove the safety margins to not avoid collision anymore_
 gui is at [http://192.168.12.20/dashboards/mirconst-guid-0000-0001-dashboards00](http://192.168.12.20/dashboards/mirconst-guid-0000-0001-dashboards00)
 
 ## Connecting MIR to internet
-_todo_
+1. On robot, detach the ethernet cable from the com express to the platform (not the one which goes to the arm, which is the Ecat). 
+   Attach new ethernet cable from com express to the main lab router (the same of the centauro)
+2. Be sure that router is connected to internet
+3. From pilot pc be sure to be disconnected to the MIR wifi.
+4. From pilot pc connect to the RELAX ethernet configuration (you can use the ethernet card which is normally used for centauro)
+5. `embedded@relax-pc.local` and run the `~/connect_internet.sh` script
+6. You now should have internet connection for the relax robot
 
 # Arm usage
 _todo probably a new wiki page is necessary to keep things more clean_
