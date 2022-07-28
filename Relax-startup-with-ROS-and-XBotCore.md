@@ -1,4 +1,4 @@
-#Relax startup with ROS and XBotCore
+# Relax startup with ROS and XBotCore
 
 ## Preliminaries
 -  [Switch on](https://github.com/ADVRHumanoids/iit-relax-ros-pkg/wiki/Relax-Startup) robot and choose `autonomous` mode. 
