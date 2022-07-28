@@ -54,7 +54,9 @@ _todo_
 _todo_
 
 ## Web Gui Info
-_todo_ gui is at [http://192.168.12.20/dashboards/mirconst-guid-0000-0001-dashboards00](http://192.168.12.20/dashboards/mirconst-guid-0000-0001-dashboards00)
+_todo_ 
+
+gui is at [http://192.168.12.20/dashboards/mirconst-guid-0000-0001-dashboards00](http://192.168.12.20/dashboards/mirconst-guid-0000-0001-dashboards00)
 
 ## Connecting MIR to internet
 _todo_
