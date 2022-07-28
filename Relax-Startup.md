@@ -9,7 +9,7 @@ Switch buttons for the platform are in the bottom left part.
 1. To switch on, press the power button (the right one among the three)  
 
    **Note**
-   If it does not switch on, see *cold startup* section
+   If it does not switch on, see [cold startup](#cold-startup) section
 
 2. Choose your mode by rotating the key (**manual** - right or **autonomous** - left)
 
@@ -66,7 +66,7 @@ _todo_
 _todo probably a new wiki page is necessary to keep things more clean_
 
 # Troubleshoot
-- Platform does not switch on. Check *cold startup* section.
+- Platform does not switch on. Check [cold startup](#cold-startup) section.
 - Platform is on but it does not move
   1. Check battery status
   2. Check if you have choose the right mode (manual - autonomous)
