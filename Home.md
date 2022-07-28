@@ -1,3 +1,3 @@
 Welcome to the iit-relax-ros-pkg wiki!
 
-See startup for some notes
+See [startup](https://github.com/ADVRHumanoids/iit-relax-ros-pkg/wiki/Relax-Startup) for some notes
