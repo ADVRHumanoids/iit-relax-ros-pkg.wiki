@@ -1,4 +1,4 @@
-After cloning this repo (current branch: devel_release)
+After cloning this repo (current to-use branch: **devel_release**)
 
 # Initial Config
 ```
