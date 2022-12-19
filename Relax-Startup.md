@@ -47,16 +47,18 @@ When you finish your experiment, please check the battery status. If it is low, 
 3. Is it ok to keep the battery connected to the robot while charging (**todo** it _should_ remain connected or is it not important?)  
 4. **todo** check for other setup on the power supply or some other safety rules, or other things I forgot to mention
 
-## Manual Mode
-_todo_
-1. Connect the pc to the robot through the web gui (you can use the pilot pc but also your personal pc). 
-2. Select manual mode. GUI remembers you that the restart button must be pressed.
-3. The restart button is on the yellow emergency case usually lying on the platform. It should blink blue. Press it. (so it **is not** one of the three buttons in the bottom left part of the robot
-4. Enjoy!
+## Manual-Autonomous Mode
+- Select your mode (key on the right bottom of the robot, **manual** - right or **autonomous** - left)
+  Manual is necessary for moving the robot through the web GUI, for other stuff (like xbot and arm usage) use autonomous
+- Connect the pc to the robot through the web gui (you can use the pilot pc but also your personal pc). 
+- Check if the restart button should be pressed. If so, it will blink blue. 
+  The restart button is on the yellow emergency case usually lying on the platform. It should blink blue. Press it. (so it **is not** one of 
+  the three buttons in the bottom left part of the robot
+- Enjoy!
 
-
-## Autonomous Mode
-_todo_
+## Remove safety base collision avoidance
+** Take care to not hit people or objects **
+- On the web gui, run the test fortress script. Leds around the base should pulse blue.
 
 ## Web Gui Info
 gui is at [http://192.168.12.20/dashboards/mirconst-guid-0000-0001-dashboards00](http://192.168.12.20/dashboards/mirconst-guid-0000-0001-dashboards00)
