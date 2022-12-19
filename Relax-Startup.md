@@ -57,7 +57,7 @@ When you finish your experiment, please check the battery status. If it is low, 
 - Enjoy!
 
 ## Remove safety base collision avoidance
-** Take care to not hit people or objects **
+**Take care to not hit people or objects**
 - On the web gui, run the test fortress script. Leds around the base should pulse blue.
 
 ## Web Gui Info
@@ -68,8 +68,9 @@ gui is at [http://192.168.12.20/dashboards/mirconst-guid-0000-0001-dashboards00]
 Now we have wifi connection also for internet with a dongle.
 1. Check that pilot pc is connected to MIR wifi but not to MIR ethernet
 2. Put someone phone in hotspot mode (in the next future we will use the main router we have)
-3. Check mac address of the phone/router **TODO**
-4. **TODO**
+4. ssh to robot
+3. Check _UUID_ of the phone/router with ```nmcli connection show``` (network manager client)
+4. ```sudo nmcli c up uuid <SELECTED UUID>```
 
 
 
