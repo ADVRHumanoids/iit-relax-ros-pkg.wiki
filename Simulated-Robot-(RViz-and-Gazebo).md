@@ -37,7 +37,7 @@ XBot Gui (in practice to run always)
 xbot2-gui
 ```
 
-Cartesio (Cartesian control)
+Cartesio (Cartesian control, it will use the config file in ```[...]/iit-relax-ros-pkg/relax_cartesio/relax_arm_stack.yaml``` )
 ```
 roslaunch relax_cartesio relax_arm.launch
 ```
