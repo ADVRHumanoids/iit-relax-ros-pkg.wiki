@@ -68,7 +68,7 @@ gui is at [http://192.168.12.20/dashboards/mirconst-guid-0000-0001-dashboards00]
 Now we have wifi connection also for internet with a dongle.
 1. Check that pilot pc is connected to MIR wifi but not to MIR ethernet
 2. Put someone phone in hotspot mode (in the next future we will use the main router we have)
-4. ssh to robot
+4. ssh to robot ```ssh -X embedded@192.168.12.77```
 3. Check _UUID_ of the phone/router with ```nmcli connection show``` (network manager client)
 4. ```sudo nmcli c up uuid <SELECTED UUID>```
 
