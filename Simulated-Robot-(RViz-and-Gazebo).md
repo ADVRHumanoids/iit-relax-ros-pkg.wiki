@@ -1,0 +1,44 @@
+After cloning this repo (current branch: devel_release)
+
+# Initial Config
+```
+set_xbot2_config [...]/iit-relax-ros-pkg/relax_config/relax_arm_basic.yaml 
+```
+
+## RViz only
+**First terminal** (xbot)
+```
+xbot2-core --hw dummy
+```
+**Second terminal** (rviz visualization)
+```
+roslaunch relax_urdf relax.launch
+```
+
+## With Gazebo
+**First terminal** (gazebo)
+```
+roslaunch relax_urdf relax.launch
+```
+**Second terminal** (xbot)
+```
+xbot2-core --simtime --hw sim
+
+```
+**Third terminal** (rviz visualization)
+```
+roslaunch relax_urdf relax.launch
+```
+
+
+## Optional
+XBot Gui (in practice to run always)
+```
+xbot2-gui
+```
+
+Cartesio (Cartesian control)
+```
+roslaunch relax_cartesio relax_arm.launch
+```
+
