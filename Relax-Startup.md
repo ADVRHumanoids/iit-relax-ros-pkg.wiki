@@ -59,11 +59,17 @@ _todo_
 _todo_
 
 ## Web Gui Info
-_todo, like how to remove the safety margins to not avoid collision anymore_   
-
 gui is at [http://192.168.12.20/dashboards/mirconst-guid-0000-0001-dashboards00](http://192.168.12.20/dashboards/mirconst-guid-0000-0001-dashboards00)
 
 ## Connecting MIR to internet
+
+Now we have wifi connection also for internet with a dongle.
+1. Check that pilot pc is connected to MIR wifi but not to MIR ethernet
+2. Put someone phone in hotspot mode (in the next future we will use the main router we have)
+3. Check mac address of the phone/router **TODO**
+4. **TODO**
+
+### old way, not working anymore?
 1. On robot, detach the ethernet cable from the com express to the platform (not the one which goes to the arm, which is the Ecat). 
    Attach new ethernet cable from com express to the main lab router (the same of the centauro)
 2. Be sure that router is connected to internet
@@ -73,7 +79,7 @@ gui is at [http://192.168.12.20/dashboards/mirconst-guid-0000-0001-dashboards00]
 6. You now should have internet connection for the relax robot
 
 # Arm usage
-_todo probably a new wiki page is necessary to keep things more clean_
+Check https://github.com/ADVRHumanoids/iit-relax-ros-pkg/wiki/Relax-startup-with-ROS-and-XBotCore
 
 # Troubleshoot
 - Platform does not switch on. Check [cold startup](#cold-startup) section.
