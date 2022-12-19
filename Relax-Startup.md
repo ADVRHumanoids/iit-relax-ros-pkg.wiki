@@ -69,14 +69,7 @@ Now we have wifi connection also for internet with a dongle.
 3. Check mac address of the phone/router **TODO**
 4. **TODO**
 
-### old way, not working anymore?
-1. On robot, detach the ethernet cable from the com express to the platform (not the one which goes to the arm, which is the Ecat). 
-   Attach new ethernet cable from com express to the main lab router (the same of the centauro)
-2. Be sure that router is connected to internet
-3. From pilot pc be sure to be disconnected to the MIR wifi.
-4. From pilot pc connect to the RELAX ethernet configuration (you can use the ethernet card which is normally used for centauro)
-5. `embedded@relax-pc.local` and run the `~/connect_internet.sh` script
-6. You now should have internet connection for the relax robot
+
 
 # Arm usage
 Check https://github.com/ADVRHumanoids/iit-relax-ros-pkg/wiki/Relax-startup-with-ROS-and-XBotCore
@@ -88,4 +81,12 @@ Check https://github.com/ADVRHumanoids/iit-relax-ros-pkg/wiki/Relax-startup-with
   2. Check if you have choose the right mode (manual - autonomous)
   3. Check if some cables are hanging on the platform sides, making the sensors to detect them an not moving to avoid collision
 
-
+# Other
+### old way cabled internet connection (not working anymore for now)
+1. On robot, detach the ethernet cable from the com express to the platform (not the one which goes to the arm, which is the Ecat). 
+   Attach new ethernet cable from com express to the main lab router (the same of the centauro)
+2. Be sure that router is connected to internet
+3. From pilot pc be sure to be disconnected to the MIR wifi.
+4. From pilot pc connect to the RELAX ethernet configuration (you can use the ethernet card which is normally used for centauro)
+5. `embedded@relax-pc.local` and run the `~/connect_internet.sh` script
+6. You now should have internet connection for the relax robot
