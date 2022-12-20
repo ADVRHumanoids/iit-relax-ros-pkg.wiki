@@ -7,11 +7,11 @@ set_xbot2_config [...]/iit-relax-ros-pkg/relax_config/relax_arm_basic.yaml
 and source this repo with the usual ```source [...]/devel/setup.bash```
 
 ## RViz only
-**First terminal** (xbot)
+**First terminal** (rviz visualization)
 ```
 roslaunch relax_urdf relax.launch
 ```
-**Second terminal** (rviz visualization)
+**Second terminal** (xbot)
 ```
 xbot2-core --hw dummy
 ```
