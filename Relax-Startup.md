@@ -72,6 +72,8 @@ Now we have wifi connection also for internet with a dongle.
 3. Check _UUID_ of the phone/router with ```nmcli connection show``` (network manager client)
 4. ```sudo nmcli c up uuid <SELECTED UUID>```
 
+**Note** if this is the first time connection, check SSID name with ```sudo nmcli dev wifi list``` and then connect with ```sudo nmcli dev wifi connect --ask <SSID_NAME>```. If things does not work, reboot the system and try with the points above, you should see the new saved connection with ```nmcli connection show```
+
 
 
 # Arm usage
