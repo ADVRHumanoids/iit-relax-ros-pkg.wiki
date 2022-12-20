@@ -4,21 +4,22 @@ After cloning this repo (current to-use branch: **devel_release**)
 ```
 set_xbot2_config [...]/iit-relax-ros-pkg/relax_config/relax_arm_basic.yaml 
 ```
+and source this repo with the usual ```source [...]/devel/setup.bash```
 
 ## RViz only
 **First terminal** (xbot)
 ```
-xbot2-core --hw dummy
+roslaunch relax_urdf relax.launch
 ```
 **Second terminal** (rviz visualization)
 ```
-roslaunch relax_urdf relax.launch
+xbot2-core --hw dummy
 ```
 
 ## With Gazebo
 **First terminal** (gazebo)
 ```
-roslaunch relax_urdf relax.launch
+roslaunch relax_gazebo relax_world.launch
 ```
 **Second terminal** (xbot)
 ```
