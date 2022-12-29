@@ -18,6 +18,7 @@ xbot2-core --hw dummy
 
 ## With Gazebo
 **First terminal** (gazebo)
+*Note*: it is necessary to install this: `sudo apt install ros-$ROS_DISTRO-mir-gazebo`
 ```
 roslaunch relax_gazebo relax_world.launch
 ```
