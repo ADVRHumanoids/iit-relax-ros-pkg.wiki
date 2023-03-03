@@ -16,9 +16,7 @@ Switch buttons for the platform are in the bottom left part.
 3. Connect your pc to the MIR wifi (`MiR_202303115` - password is `D3A5L9h8G9yIpsTl`)
 
 4. Visit the web GUI at [http://192.168.12.20/dashboards/mirconst-guid-0000-0001-dashboards00](http://192.168.12.20/dashboards/mirconst-guid-0000-0001-dashboards00)  
-  **Note** If link does not work, check the ip address of the link itself
-
-  **Note** If you're asked for credentials, make sure you're not using an incognito/private window
+  **Note** If link does not work, check the ip address of the link itself; **Note** If you're asked for credentials, make sure you're not using an incognito/private window
 
 
 ### Cold Startup
