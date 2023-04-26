@@ -93,7 +93,16 @@ gui is at [http://192.168.12.20/dashboards/mirconst-guid-0000-0001-dashboards00]
     ssh -X embedded@192.168.12.77
     rosrun utility_plugins jointTrajInterpol 
     ```
-   
+- If you want to use the Physical Interaction module to drive the RELAX cobot you need to run the following:
+```
+ssh -X embedded@192.168.12.77
+./src/relax_ws/src/relax_multi_modal/python/relax_interaction_driving.py 
+``` 
+And enable it through a ROS service from CLI or GUI:
+
+```
+rosservice call /enable_physical_interaction 1
+```
 
 
 ## Connecting MIR to internet
