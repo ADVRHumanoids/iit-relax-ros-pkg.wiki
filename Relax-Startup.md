@@ -63,6 +63,39 @@ When you finish your experiment, please check the battery status. If it is low, 
 ## Web Gui Info
 gui is at [http://192.168.12.20/dashboards/mirconst-guid-0000-0001-dashboards00](http://192.168.12.20/dashboards/mirconst-guid-0000-0001-dashboards00)
 
+## Control the RELAX using the Tactile Robots GUI
+
+- Power on the robot and follow the instruction above to make it start and to be able to interact with it in unsafe mode.
+- Access the embedded RELAX PC using ssh and start the following processes:
+
+    1. MIR drivers to allow ROS communication from the MIR to the RELAX embedded PC: 
+    ```
+    ssh -X embedded@192.168.12.77
+    mon launch mir_driver mir.launch
+    ```
+    2. Launch the ROS bridge server and the tf2 web republisher for the Tactile Robots GUI:
+    ```
+    ssh -X embedded@192.168.12.77
+    mon launch ~/src/gui_relax/launch_relax.launch 
+    ```
+    3. Launch EtherCAT master :
+    ```
+    ssh -X embedded@192.168.12.77
+    ecat_master 
+    ```
+    4. Launch xbot2 :
+    ```
+    ssh -X embedded@192.168.12.77
+    xbot2-core --hw ec_imp 
+    ```
+    5. Launch an auxiliary node to interpolate the joint movements.
+    ```
+    ssh -X embedded@192.168.12.77
+    rosrun utility_plugins jointTrajInterpol 
+    ```
+   
+
+
 ## Connecting MIR to internet
 
 Now we have wifi connection also for internet with a dongle.
