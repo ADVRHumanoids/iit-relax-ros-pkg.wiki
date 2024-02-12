@@ -3,7 +3,7 @@
 ## Preliminaries
 -  [Switch on](https://github.com/ADVRHumanoids/iit-relax-ros-pkg/wiki/Relax-Startup) robot and choose `autonomous` mode. 
 - Connect your pc to the MIR wifi (MiR_202303115 - password is D3A5L9h8G9yIpsTl)
-- Identify robot ip. As today is `192.168.12.77`, and pc user + pc name is `embedded@relax-pc`, pass is `pitagora`
+- Identify robot ip. As today is `192.168.12.77`, and pc user + pc name is `embedded@relax-pc`, pass is the usual one
 
 - Set the ROS stuff on your pc (or the pilot pc):
    ```
