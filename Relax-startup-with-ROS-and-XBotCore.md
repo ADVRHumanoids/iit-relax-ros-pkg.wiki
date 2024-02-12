@@ -1,7 +1,8 @@
 # Relax startup with ROS and XBotCore
 
 ## Preliminaries
--  [Switch on](https://github.com/ADVRHumanoids/iit-relax-ros-pkg/wiki/Relax-Startup) robot and choose `autonomous` mode. 
+-  [Switch on](https://github.com/ADVRHumanoids/iit-relax-ros-pkg/wiki/Relax-Startup) robot with `autonomous` mode. 
+- probably you also want to disable collision checker, since if collision is detected, power to the arm is cut down. So, once robot is up, without any obstacles, run the test fortex from the mir gui, to disable collision mode.
 - Connect your pc to the MIR wifi (MiR_202303115 - password is D3A5L9h8G9yIpsTl)
 - Identify robot ip. As today is `192.168.12.77`, and pc user + pc name is `embedded@relax-pc`, pass is the usual one
 
