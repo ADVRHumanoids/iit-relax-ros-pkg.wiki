@@ -2,7 +2,8 @@
 
 ## Preliminaries
 -  [Switch on](https://github.com/ADVRHumanoids/iit-relax-ros-pkg/wiki/Relax-Startup) robot with `autonomous` mode. 
-- probably you also want to disable collision checker, since if collision is detected, power to the arm is cut down. So, once robot is up, without any obstacles, run the test fortex from the mir gui, to disable collision mode.
+- Optional To remove safety avoidance collision of the base, check https://github.com/ADVRHumanoids/iit-relax-ros-pkg/wiki/Relax-Startup#remove-safety-base-collision-avoidance
+Note that when on, the safety collision avoidance of the base, if engaged, other than stopping the base, will shut down also the ecat_master (so you will need to run it again togheter will xbot and your plugins)
 - Connect your pc to the MIR wifi (MiR_202303115 - password is D3A5L9h8G9yIpsTl)
 - Identify robot ip. As today is `192.168.12.77`, and pc user + pc name is `embedded@relax-pc`, pass is the usual one
 
