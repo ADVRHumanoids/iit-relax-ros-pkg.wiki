@@ -19,6 +19,8 @@ Switch buttons for the platform are in the bottom left part.
   **Note** If link does not work, check the ip address of the link itself; 
   **Note** If you're asked for credentials, they are `admin` `admin`
 
+5. Unrelease emergency button (press blinking blue + release red one). Take care that if obstacles are detected, the robot will not start. 
+
 
 ### Cold Startup
 From official doc:
