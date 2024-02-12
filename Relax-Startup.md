@@ -61,7 +61,7 @@ When you finish your experiment, please check the battery status. If it is low, 
 
 ## Remove safety base collision avoidance
 **Take care to not hit people or objects**
-- On the web gui, run the test fortress script. Leds around the base should pulse blue.
+- On the web gui, run the test fortress script. Leds around the base should pulse blue-purple-yellow wave.
 
 ## Web Gui Info
 gui is at [http://192.168.12.20/dashboards/mirconst-guid-0000-0001-dashboards00](http://192.168.12.20/dashboards/mirconst-guid-0000-0001-dashboards00)
