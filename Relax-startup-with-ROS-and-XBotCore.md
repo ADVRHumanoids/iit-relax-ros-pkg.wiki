@@ -21,6 +21,8 @@ Note that when on, the safety collision avoidance of the base, if engaged, other
   2. `xbot2-core --hw ec_idle` (idle when you do not need arm, otherwise put `ec_pos`, `ec_imp` as necessary
   3. `mon launch mir_driver mir.launch`
 
+- **Important** Be sure that the joint brakes have been released. Strong clicks should be heard
+
 - Send velocity commands to the platform through the `/cmd_vel` topic, see status echoing `/odom`
   **WARNING** following these instructions, you will not have the safety stop if obstacles are detected (*todo* can we have instead??) 
 
