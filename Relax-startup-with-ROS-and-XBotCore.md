@@ -21,7 +21,6 @@ Note that when on, the safety collision avoidance of the base, if engaged, other
   1. `ecat_master`
   2. `xbot2-core --hw ec_idle` (idle when you do not need arm, otherwise put `ec_pos`, `ec_imp` as necessary
   3. `mon launch mir_driver mir.launch` 
-  *note:*
 
 - **Important** Be sure that the joint brakes have been released. Strong clicks should be heard
 
