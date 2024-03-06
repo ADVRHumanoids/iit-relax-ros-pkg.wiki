@@ -17,9 +17,11 @@ Note that when on, the safety collision avoidance of the base, if engaged, other
 
 - ssh to robot: `ssh -X embedded@192.168.12.77`. (to be done in **three** different terminals)
   **Note**: ip is different from the ip of the GUI (which is `192.168.12.20` as today)
+  **Note2**: mir driver not necessary if you need only the arm and not the base
   1. `ecat_master`
   2. `xbot2-core --hw ec_idle` (idle when you do not need arm, otherwise put `ec_pos`, `ec_imp` as necessary
-  3. `mon launch mir_driver mir.launch`
+  3. `mon launch mir_driver mir.launch` 
+  *note:*
 
 - **Important** Be sure that the joint brakes have been released. Strong clicks should be heard
 
