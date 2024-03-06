@@ -15,8 +15,8 @@ Note that when on, the safety collision avoidance of the base, if engaged, other
    you can put these in your `~/.bashrc` for your convenience. Check that mir ip is that one for the `ROS_MASTER_URI`  
    Also be sure that `<your_ip>` is the ip given from the wifi connection with mir, and not something else
 
-- ssh to robot: `ssh -X embedded@192.168.12.77`. (to be done in **three** different terminals)
-  **Note**: ip is different from the ip of the GUI (which is `192.168.12.20` as today)
+- ssh to robot: `ssh -X embedded@192.168.12.77`. (to be done in **three** different terminals)  
+  **Note**: ip is different from the ip of the GUI (which is `192.168.12.20` as today)  
   **Note2**: mir driver not necessary if you need only the arm and not the base
   1. `ecat_master`
   2. `xbot2-core --hw ec_idle` (idle when you do not need arm, otherwise put `ec_pos`, `ec_imp` as necessary
