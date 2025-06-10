@@ -1,3 +1,5 @@
+**Just notes, you do not want to use it**
+
 # Relax Web GUI notes  
 1 - ssh -X embedded@192.168.12.77  
 2 - export uri on gedit (pilot)  
